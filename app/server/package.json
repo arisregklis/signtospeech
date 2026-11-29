@@ -1,0 +1,17 @@
+{
+  "name": "flux-server",
+  "private": true,
+  "type": "module",
+  "description": "Flux local API: text -> playlist of pre-rendered sign clips (contract: app/core/src/api.ts).",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "openai": "^7.57.0"
+  }
+}

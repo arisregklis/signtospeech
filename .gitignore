@@ -1,0 +1,49 @@
+# outputs and dependencies
+out/
+.venv/
+**/__pycache__/
+.pytest_cache/
+motion/models/
+node_modules/
+pipeline/node_modules/
+experiments/e0/runs/
+dist/
+.output/
+*.log
+.claude/
+
+# generated screenshots (the committed ones in app/web/docs and app/extension/screenshots stay tracked)
+app/web/screenshots/
+
+# secrets (key files never go in the repo; point FAL_KEY_FILE / OPENAI_API_KEY_FILE at them)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*-key*.txt
+
+# packaged extension builds
+*.crx
+
+# raw datasets are big, keep them outside the repo
+*.zip
+raw/
+
+# personal photos never go in this repo
+photos/
+
+.DS_Store
+
+# puppet/
+puppet/models/
+puppet/node_modules/
+puppet/dist/
+translate/cache/
+
+# app/recognizer/
+app/recognizer/models/
+app/recognizer/.venv/
+
+# experiments/lucy-realtime/
+experiments/lucy-realtime/dist/

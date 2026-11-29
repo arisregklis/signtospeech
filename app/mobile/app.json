@@ -1,0 +1,76 @@
+{
+  "expo": {
+    "name": "Flux",
+    "slug": "flux",
+    "scheme": "flux",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#f6f6fb",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.flux.mobile",
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "Flux turns what people around you say into sign language. Speech is recognised on this device.",
+        "NSMicrophoneUsageDescription": "Flux listens to speech around you so it can be signed and captioned.",
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true,
+          "NSAllowsLocalNetworking": true
+        },
+        "NSLocalNetworkUsageDescription": "Flux connects to the signing server on your local network.",
+        "NSCameraUsageDescription": "Flux watches your hands so your signing can be turned into speech. Video stays on this phone and your own server."
+      }
+    },
+    "android": {
+      "package": "app.flux.mobile",
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.CAMERA",
+        "android.permission.INTERNET"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#1f3fd6",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single",
+      "backgroundColor": "#f6f6fb"
+    },
+    "plugins": [
+      "expo-video",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Flux watches your hands so your signing can be turned into speech. Video stays on this phone and your own server.",
+          "microphonePermission": false,
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Flux listens to speech around you so it can be signed and captioned.",
+          "speechRecognitionPermission": "Flux turns what people around you say into sign language. Speech is recognised on this device.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox"
+          ]
+        }
+      ],
+      "expo-asset",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ]
+  }
+}
