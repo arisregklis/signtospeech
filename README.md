@@ -206,11 +206,6 @@ Measured during the build on a laptop CPU with no GPU. Details are in [`experime
 
 ## Team
 
-Built at a hackathon by:
-
-- **Nikos Fourlis** ([@fourlhs](https://github.com/fourlhs))
-- **Alex Nomikos** ([@nomikosalex](https://github.com/nomikosalex))
-- **Ledi Brati** ([@LedionBrati](https://github.com/LedionBrati))
 
 ## Licences and data
 
